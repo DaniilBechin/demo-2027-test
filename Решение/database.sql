@@ -2,12 +2,12 @@
 -- PostgreSQL database dump
 --
 
-\restrict Pf656VdJXhEBsahIcfR2bSQjS3vfJDAsxxnGhkLef8izNwPXFK2e51Efu3u7yka
+\restrict GgHqyodSyxUSGScQ2xSeyaQA3ra61POhsdoIOHDPZpn18qUddfRBH7P8Tbi8rTD
 
 -- Dumped from database version 17.7
 -- Dumped by pg_dump version 17.7
 
--- Started on 2026-12-02 22:08:10
+-- Started on 2026-12-03 00:01:35
 
 SET statement_timeout = 0;
 SET lock_timeout = 0;
@@ -503,26 +503,6 @@ INSERT INTO public.users VALUES ('Павлова', 'Елена', 'Петровн
 INSERT INTO public.users VALUES ('Козлов', 'Роман', 'Олегович', 'rkozlov', 'Администратор', 18);
 INSERT INTO public.users VALUES ('Степанова', 'Виктория', 'Романовна', 'vstepanova', 'Менеджер', 19);
 INSERT INTO public.users VALUES ('Николаев', 'Владимир', 'Иванович', 'vnikolaev', 'Авторизованный пользователь', 20);
-INSERT INTO public.users VALUES ('Иванов', 'Иван', 'Сергеевич', 'isivanov', 'Администратор', 21);
-INSERT INTO public.users VALUES ('Петров', 'Пётр', 'Алексеевич', 'papetrov', 'Менеджер', 22);
-INSERT INTO public.users VALUES ('Сидорова', 'Анна', 'Дмитриевна', 'asidorova', 'Авторизованный пользователь', 23);
-INSERT INTO public.users VALUES ('Кузнецова', 'Екатерина', 'Андреевна', 'ekuznetsova', 'Менеджер', 24);
-INSERT INTO public.users VALUES ('Смирнов', 'Дмитрий', 'Владимирович', 'dsmirnov', 'Авторизованный пользователь', 25);
-INSERT INTO public.users VALUES ('Попов', 'Алексей', 'Николаевич', 'apopov', 'Администратор', 26);
-INSERT INTO public.users VALUES ('Васильева', 'Ольга', 'Игоревна', 'ovasileva', 'Авторизованный пользователь', 27);
-INSERT INTO public.users VALUES ('Соколов', 'Павел', 'Викторович', 'psokolov', 'Менеджер', 28);
-INSERT INTO public.users VALUES ('Михайлова', 'Татьяна', 'Юрьевна', 'tmikhailova', 'Авторизованный пользователь', 29);
-INSERT INTO public.users VALUES ('Новикова', 'Наталья', 'Сергеевна', 'nnovikova', 'Менеджер', 30);
-INSERT INTO public.users VALUES ('Фёдоров', 'Андрей', 'Максимович', 'afedorov', 'Администратор', 31);
-INSERT INTO public.users VALUES ('Морозов', 'Сергей', 'Павлович', 'smorozov', 'Авторизованный пользователь', 32);
-INSERT INTO public.users VALUES ('Волкова', 'Юлия', 'Александровна', 'jvolkova', 'Менеджер', 33);
-INSERT INTO public.users VALUES ('Алексеев', 'Артём', 'Евгеньевич', 'aalekseev', 'Авторизованный пользователь', 34);
-INSERT INTO public.users VALUES ('Лебедева', 'Ирина', 'Владимировна', 'ilebedeva', 'Авторизованный пользователь', 35);
-INSERT INTO public.users VALUES ('Егоров', 'Никита', 'Денисович', 'negorov', 'Менеджер', 36);
-INSERT INTO public.users VALUES ('Павлова', 'Елена', 'Петровна', 'epavlova', 'Авторизованный пользователь', 37);
-INSERT INTO public.users VALUES ('Козлов', 'Роман', 'Олегович', 'rkozlov', 'Администратор', 38);
-INSERT INTO public.users VALUES ('Степанова', 'Виктория', 'Романовна', 'vstepanova', 'Менеджер', 39);
-INSERT INTO public.users VALUES ('Николаев', 'Владимир', 'Иванович', 'vnikolaev', 'Авторизованный пользователь', 40);
 
 
 --
@@ -615,11 +595,11 @@ ALTER TABLE ONLY public.users
     ADD CONSTRAINT users_pkey PRIMARY KEY (id);
 
 
--- Completed on 2026-12-02 22:08:40
+-- Completed on 2026-12-03 00:01:49
 
 --
 -- PostgreSQL database dump complete
 --
 
-\unrestrict Pf656VdJXhEBsahIcfR2bSQjS3vfJDAsxxnGhkLef8izNwPXFK2e51Efu3u7yka
+\unrestrict GgHqyodSyxUSGScQ2xSeyaQA3ra61POhsdoIOHDPZpn18qUddfRBH7P8Tbi8rTD
 
