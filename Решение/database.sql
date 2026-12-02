@@ -547,7 +547,7 @@ SELECT pg_catalog.setval('public.stock_items_id_seq', 92, true);
 -- Name: users_id_seq; Type: SEQUENCE SET; Schema: public; Owner: -
 --
 
-SELECT pg_catalog.setval('public.users_id_seq', 40, true);
+SELECT pg_catalog.setval('public.users_id_seq', 20, true);
 
 
 --
